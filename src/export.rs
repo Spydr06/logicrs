@@ -15,7 +15,6 @@ pub struct ModuleFile {
 }
 
 impl FileExtension for ModuleFile {
-    const FILE_EXTENSION: &'static str = "lrsmod";
     const FILE_PATTERN: &'static str = "*.lrsmod";
 
     fn file_filter() -> gtk::FileFilter {

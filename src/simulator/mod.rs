@@ -25,10 +25,6 @@ use crate::{
     ui::{circuit_view::CircuitView, main_window::MainWindow},
 };
 
-pub trait Identifiable {
-    type ID;
-}
-
 type UICallbackStore = RefCell<Option<(RefCell<Option<MainWindow>>, Receiver<UICallback>)>>;
 
 thread_local! {

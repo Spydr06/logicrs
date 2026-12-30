@@ -96,10 +96,6 @@ pub struct Plot {
     to_update: HashSet<BlockID>,
 }
 
-impl Identifiable for Plot {
-    type ID = PlotDescriptor;
-}
-
 impl Plot {
     pub fn new() -> Self {
         Self {

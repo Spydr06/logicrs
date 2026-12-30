@@ -1,3 +1,7 @@
+#![feature(let_chains)]
+#![feature(const_trait_impl)]
+#![feature(if_let_guard)]
+
 mod application;
 mod config;
 mod export;
@@ -18,7 +22,6 @@ use adw::prelude::ApplicationExtManual;
 use application::Application;
 
 trait FileExtension {
-    const FILE_EXTENSION: &'static str;
     const FILE_PATTERN: &'static str;
 
     fn file_filter() -> gtk::FileFilter;

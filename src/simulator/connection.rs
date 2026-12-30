@@ -291,10 +291,6 @@ pub struct Connection {
     segments: HashMap<Id, Segment>,
 }
 
-impl Identifiable for Connection {
-    type ID = ConnectionID;
-}
-
 impl Connection {
     pub fn new(origin: Port, segments: Vec<Segment>) -> Self {
         Self {

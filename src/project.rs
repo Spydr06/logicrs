@@ -51,7 +51,6 @@ impl Serialize for Project {
 }
 
 impl FileExtension for Project {
-    const FILE_EXTENSION: &'static str = "lrsproj";
     const FILE_PATTERN: &'static str = "*.lrsproj";
 
     fn file_filter() -> gtk::FileFilter {

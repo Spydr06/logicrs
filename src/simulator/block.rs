@@ -43,10 +43,6 @@ pub struct Block {
     color: Option<Color>,
 }
 
-impl Identifiable for Block {
-    type ID = BlockID;
-}
-
 impl Block {
     pub const MAX_CONNECTIONS: u8 = 128;
 
